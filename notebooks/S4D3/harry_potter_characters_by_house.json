@@ -1,0 +1,294 @@
+{
+    "Gryffindor": [
+        {
+            "name": "Harry Potter",
+            "description": "Harry Potter, a brave, loyal, and sometimes impulsive Gryffindor, has mastered Defense Against the Dark Arts and Quidditch. He has strong friendships with Ron Weasley and Hermione Granger, a longstanding rivalry with Draco Malfoy, and is married to Ginny Weasley. He was mentored by Albus Dumbledore and had early conflicts with Severus Snape. Harry lost his parents as a baby, participated in the Triwizard Tournament, and founded Dumbledore's Army.",
+            "skills": [
+                "Defense Against the Dark Arts",
+                "Quidditch"
+            ],
+            "friends": [
+                "Ron Weasley",
+                "Hermione Granger"
+            ],
+            "enemies": [
+                "Draco Malfoy"
+            ],
+            "mentors": [
+                "Albus Dumbledore"
+            ],
+            "major_events": [
+                "Lost parents",
+                "Triwizard Tournament",
+                "Founded Dumbledore's Army"
+            ],
+            "family": [
+                "James Potter (father)",
+                "Lily Potter (mother)",
+                "Ginny Weasley (wife)"
+            ],
+            "role": "Protagonist"
+        },
+        {
+            "name": "Hermione Granger",
+            "description": "Hermione Granger, known for her intelligence, meticulous nature, and kindness, excels in Charms and Potion Making. She values her friendships with Harry Potter and Ron Weasley, which have been pivotal throughout her time at Hogwarts. She was mentored by Minerva McGonagall and initially conflicted with Draco Malfoy. Hermione helped found Dumbledore's Army and played a crucial role in the Battle of Hogwarts.",
+            "skills": [
+                "Charms",
+                "Potion Making"
+            ],
+            "friends": [
+                "Harry Potter",
+                "Ron Weasley"
+            ],
+            "enemies": [
+                "Draco Malfoy"
+            ],
+            "mentors": [
+                "Minerva McGonagall"
+            ],
+            "major_events": [
+                "Founded Dumbledore's Army",
+                "Battle of Hogwarts"
+            ],
+            "family": [
+                "Ron Weasley (husband)"
+            ],
+            "role": "Main Character"
+        },
+        {
+            "name": "Ron Weasley",
+            "description": "Ron Weasley, a loyal, sometimes fearful, and humorous Gryffindor, is skilled in Wizard Chess and Quidditch. He cherishes his friendships with Harry and Hermione, is married to Hermione Granger, and has a large family including siblings Ginny, Fred, and George Weasley. Ron played a key role in the Battle of Hogwarts and destroyed one of Voldemort's Horcruxes.",
+            "skills": [
+                "Wizard Chess",
+                "Quidditch"
+            ],
+            "friends": [
+                "Harry Potter",
+                "Hermione Granger"
+            ],
+            "enemies": [
+                "Draco Malfoy"
+            ],
+            "mentors": [],
+            "major_events": [
+                "Battle of Hogwarts",
+                "Destroyed Horcrux"
+            ],
+            "family": [
+                "Hermione Granger (wife)",
+                "Ginny Weasley (sister)",
+                "Fred Weasley (brother)",
+                "George Weasley (brother)"
+            ],
+            "role": "Main Character"
+        }
+    ],
+    "Slytherin": [
+        {
+            "name": "Draco Malfoy",
+            "description": "Draco Malfoy of Slytherin embodies ambition, cunning, and resourcefulness. He is skilled in Potion Making and Duelling. Draco has complex relationships, often in conflict with Harry Potter, but maintains close ties with friends like Crabbe and Goyle. He was a reluctant participant in the Death Eaters' activities and helped Harry indirectly during the Battle of Hogwarts.",
+            "skills": [
+                "Potion Making",
+                "Duelling"
+            ],
+            "friends": [
+                "Crabbe",
+                "Goyle"
+            ],
+            "enemies": [
+                "Harry Potter"
+            ],
+            "mentors": [
+                "Severus Snape"
+            ],
+            "major_events": [
+                "Reluctant Death Eater",
+                "Helped Harry during Battle of Hogwarts"
+            ],
+            "family": [
+                "Lucius Malfoy (father)",
+                "Narcissa Malfoy (mother)"
+            ],
+            "role": "Antagonist"
+        },
+        {
+            "name": "Severus Snape",
+            "description": "Severus Snape, a complex and loyal Slytherin, is profoundly skilled in Potions and the Dark Arts. He maintained professional relationships with colleagues like Albus Dumbledore and had a troubled history with James Potter, marked by deep-seated animosity. Snape played a crucial role in the protection of Harry Potter and ultimately died by Voldemort's hand.",
+            "skills": [
+                "Potions",
+                "Dark Arts"
+            ],
+            "friends": [
+                "Albus Dumbledore"
+            ],
+            "enemies": [
+                "James Potter"
+            ],
+            "mentors": [
+                "Albus Dumbledore"
+            ],
+            "major_events": [
+                "Protected Harry Potter",
+                "Killed by Voldemort"
+            ],
+            "family": [],
+            "role": "Complex Character"
+        },
+        {
+            "name": "Bellatrix Lestrange",
+            "description": "Bellatrix Lestrange, a fanatical and cruel Slytherin, is known for her loyalty to Voldemort and her proficiency in the Dark Arts. She has no friends but is feared and respected by other Death Eaters. Bellatrix has a deep hatred for Harry Potter and his allies and killed Sirius Black in the Battle of the Department of Mysteries.",
+            "skills": [
+                "Dark Arts",
+                "Duelling"
+            ],
+            "friends": [
+                "Voldemort"
+            ],
+            "enemies": [
+                "Harry Potter",
+                "Sirius Black"
+            ],
+            "mentors": [
+                "Voldemort"
+            ],
+            "major_events": [
+                "Killed Sirius Black",
+                "Battle of Hogwarts"
+            ],
+            "family": [
+                "Narcissa Malfoy (sister)",
+                "Andromeda Tonks (sister)"
+            ],
+            "role": "Antagonist"
+        }
+    ],
+    "Ravenclaw": [
+        {
+            "name": "Luna Lovegood",
+            "description": "Luna Lovegood, a quirky, honest, and open-minded Ravenclaw, has a deep fascination for Magical Creatures. Her unique perspective and kindness have earned her friendships with Harry Potter and Neville Longbottom. Luna was often ridiculed for her beliefs but remained steadfast. She was kidnapped by Death Eaters but was rescued by Harry and friends.",
+            "skills": [
+                "Knowledge of Magical Creatures"
+            ],
+            "friends": [
+                "Harry Potter",
+                "Neville Longbottom"
+            ],
+            "enemies": [],
+            "mentors": [],
+            "major_events": [
+                "Kidnapped by Death Eaters",
+                "Rescued by Harry and friends"
+            ],
+            "family": [],
+            "role": "Supporting Character"
+        },
+        {
+            "name": "Cho Chang",
+            "description": "Cho Chang, a kind and talented Ravenclaw, is known for her skill in Quidditch and her brief romantic relationship with Harry Potter. She is a member of Dumbledore's Army and participated in the Battle of Hogwarts.",
+            "skills": [
+                "Quidditch"
+            ],
+            "friends": [
+                "Harry Potter",
+                "Cedric Diggory"
+            ],
+            "enemies": [],
+            "mentors": [],
+            "major_events": [
+                "Member of Dumbledore's Army",
+                "Battle of Hogwarts"
+            ],
+            "family": [],
+            "role": "Supporting Character"
+        },
+        {
+            "name": "Filius Flitwick",
+            "description": "Filius Flitwick, the small and cheerful head of Ravenclaw house, is an expert in Charms and dueling. He is well-respected by students and colleagues alike and played a vital role in the defense of Hogwarts during the final battle.",
+            "skills": [
+                "Charms",
+                "Dueling"
+            ],
+            "friends": [
+                "Minerva McGonagall"
+            ],
+            "enemies": [
+                "Death Eaters"
+            ],
+            "mentors": [],
+            "major_events": [
+                "Defense of Hogwarts"
+            ],
+            "family": [],
+            "role": "Professor"
+        }
+    ],
+    "Hufflepuff": [
+        {
+            "name": "Cedric Diggory",
+            "description": "Cedric Diggory, a fair and noble Hufflepuff, was a talented Quidditch player and student. He formed a brief friendship with Harry Potter during the Triwizard Tournament and tragically lost his life in the tournament's final task.",
+            "skills": [
+                "Quidditch",
+                "Dueling"
+            ],
+            "friends": [
+                "Harry Potter"
+            ],
+            "enemies": [
+                "Voldemort"
+            ],
+            "mentors": [],
+            "major_events": [
+                "Triwizard Tournament"
+            ],
+            "family": [
+                "Amos Diggory (father)"
+            ],
+            "role": "Supporting Character"
+        },
+        {
+            "name": "Nymphadora Tonks",
+            "description": "Nymphadora Tonks, a cheerful and clumsy Hufflepuff, is a skilled Auror and Metamorphmagus. She is married to Remus Lupin and fought bravely in the Battle of Hogwarts, where she lost her life.",
+            "skills": [
+                "Auror",
+                "Metamorphmagus"
+            ],
+            "friends": [
+                "Harry Potter",
+                "Remus Lupin"
+            ],
+            "enemies": [
+                "Death Eaters"
+            ],
+            "mentors": [
+                "Mad-Eye Moody"
+            ],
+            "major_events": [
+                "Battle of Hogwarts"
+            ],
+            "family": [
+                "Remus Lupin (husband)",
+                "Teddy Lupin (son)"
+            ],
+            "role": "Supporting Character"
+        },
+        {
+            "name": "Pomona Sprout",
+            "description": "Pomona Sprout, the head of Hufflepuff house, is a dedicated and knowledgeable Herbology professor. She is well-loved by her students and played a key role in the defense of Hogwarts during the final battle.",
+            "skills": [
+                "Herbology"
+            ],
+            "friends": [
+                "Minerva McGonagall"
+            ],
+            "enemies": [
+                "Death Eaters"
+            ],
+            "mentors": [],
+            "major_events": [
+                "Defense of Hogwarts"
+            ],
+            "family": [],
+            "role": "Professor"
+        }
+    ]
+}
